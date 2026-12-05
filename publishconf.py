@@ -20,3 +20,7 @@ CATEGORY_FEED_ATOM = None
 RSS_FEED_SUMMARY_ONLY = False
 
 DELETE_OUTPUT_DIRECTORY = True
+
+# Don't publish drafts to the live site
+DRAFT_SAVE_AS = ""
+DRAFT_LANG_SAVE_AS = ""
