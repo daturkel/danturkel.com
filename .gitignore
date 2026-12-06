@@ -7,3 +7,5 @@ content/images/*
 publish.sh
 .env
 .python-version
+
+.wrangler/

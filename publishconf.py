@@ -24,3 +24,7 @@ DELETE_OUTPUT_DIRECTORY = True
 # Don't publish drafts to the live site
 DRAFT_SAVE_AS = ""
 DRAFT_LANG_SAVE_AS = ""
+
+# ...nor the images attached only to drafts
+PLUGIN_PATHS = ["plugins"]
+PLUGINS = PLUGINS + ["skip_draft_attachments"]
